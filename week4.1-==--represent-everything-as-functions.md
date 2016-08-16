@@ -1,7 +1,4 @@
-# week4.1 ==> represent everything as functions
-
-
-Excercise: <
+Excercise: 
 ```
 def ifThenElse[T](t: =>T, e:=> T): T
 
